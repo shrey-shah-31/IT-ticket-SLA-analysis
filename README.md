@@ -21,7 +21,7 @@ Why do support tickets miss their resolution targets?
 
 [View the interactive Tableau dashboard](https://public.tableau.com/app/profile/shrey.shah4948/viz/ITTicketSLADashboard/ITTicketSLADashboard)
 
-![Tableau dashboard](IT%20Ticket%20SLA%20Dashboard%20.png)
+![Tableau dashboard](IT%20Ticket%20SLA%20Dashboard.png)
 
 ## Files
 | File | Purpose |
