@@ -19,7 +19,9 @@ Why do support tickets miss their resolution targets?
 4. Move users from email to the portal, which asks for the category.
 5. Alert the owner when a ticket reaches 75% of its SLA.
 
-![Dashboard](dashboard.png)
+[View the interactive Tableau dashboard](https://public.tableau.com/app/profile/shrey.shah4948/viz/ITTicketSLADashboard/ITTicketSLADashboard)
+
+![Tableau dashboard](IT%20Ticket%20SLA%20Dashboard%20.png)
 
 ## Files
 | File | Purpose |
@@ -31,8 +33,4 @@ Why do support tickets miss their resolution targets?
 | queries.sql | SQL analysis (table name: tickets) |
 | analysis.py | Data checks, findings, dashboard |
 
-## Run
-```
-pip install -r requirements.txt
-python analysis.py
-```
+
